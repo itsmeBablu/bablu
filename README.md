@@ -1,6 +1,6 @@
 # Bablu Reddy — portfolio
 
-A Vite, React and TypeScript portfolio for full-stack development, apps, BIM and 3D work.
+A Vite, React, TypeScript, Tailwind CSS and GSAP portfolio for full-stack development, apps, BIM and 3D work.
 
 ## Develop
 
