@@ -2,6 +2,7 @@ import ibv from '../assets/ibv.png';
 import revit from '../assets/revit.png';
 import scan from '../assets/3dvis.png';
 import unreal from '../assets/unreal.png';
+import unrealLevel from '../assets/unrealld.png';
 import unity from '../assets/unity.png';
 import max from '../assets/max.png';
 import maya from '../assets/maya.png';
@@ -84,6 +85,16 @@ export const projects: Project[] = [
     slug: 'unreal-shooter', title: 'Unreal Shooter', tagline: 'A real-time game development experiment.', category: '3D', year: 'Archive', role: 'Game development', accent: 'neutral',
     stack: ['Unreal Engine', 'Blueprints'], cover: unreal, gallery: [], links: [{ label: 'Watch video', url: 'https://www.youtube.com/watch?v=8_7dC57lVCA' }],
     sections: [{ title: 'Overview', body: 'A shooter game project exploring real-time development in Unreal Engine.' }],
+  },
+  {
+    slug: 'level-design', title: 'Level Design', tagline: 'Building worlds for real-time experiences.', category: '3D', year: 'Archive', role: 'Level design', accent: 'neutral',
+    stack: ['Unreal Engine', 'Level design'], cover: unrealLevel, gallery: [], links: [{ label: 'Watch video', url: 'https://www.youtube.com/watch?v=gB7iR97bVvU' }],
+    sections: [{ title: 'Overview', body: 'A real-time level design project from the original portfolio.' }],
+  },
+  {
+    slug: 'augmented-reality', title: 'Augmented Reality', tagline: 'Digital ideas in the physical world.', category: '3D', year: 'Archive', role: 'Development', accent: 'neutral',
+    stack: ['Augmented reality'], cover: ar, gallery: [], links: [{ label: 'Watch video', url: 'https://www.youtube.com/shorts/aGxmbuZdpS8' }],
+    sections: [{ title: 'Overview', body: 'An augmented reality experiment from the original portfolio.' }],
   },
   {
     slug: 'vr-archer', title: 'VR Archer Game', tagline: 'An immersive interaction experiment.', category: '3D', year: 'Archive', role: 'Game development', accent: 'neutral',
