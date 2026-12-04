@@ -1,0 +1,5 @@
+import './pages.css';
+
+export default function Contact() {
+  return <main className="inner-page contact-page" id="main-content"><div className="page-intro"><span className="page-kicker">03 / GET IN TOUCH</span><h1>Let's make<br /><em>something real.</em></h1><p>Have an idea, a project, or a complex problem worth solving? I'd love to hear about it.</p></div><div className="contact-panel"><div><span className="page-kicker">DROP ME A LINE</span><a className="contact-email" href="mailto:kanala.babureddy@gmail.com">kanala.babureddy@gmail.com <span>↗</span></a><p>Based in Leimen, Germany · Open to conversations worldwide.</p><a className="contact-phone" href="tel:+4915129449634">+49 1512 9449634 ↗</a></div><div className="contact-socials"><span>FIND ME ELSEWHERE</span><a href="https://www.linkedin.com/in/babu-reddy-6294b4131/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/itsmeBablu" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.instagram.com/itsme_bablu/" target="_blank" rel="noreferrer">Instagram ↗</a></div></div></main>;
+}
